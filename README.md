@@ -1,16 +1,27 @@
-## Hi there 👋
+## 👋 Applied Informatics Student
+### Network Engineering Specialization
 
-<!--
-**BaTaNav/BaTaNav** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 💻 Technologies & Tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am currently working with:
+* Java
+* JavaScript
+* HTML & CSS
+* C#
+* PHP/Laravel
+* SQL
+* React
+* Cisco Packet Tracer
+
+### 🔧 Networking
+
+* Proficient with simulated and physical networking hardware.
+
+---
+
+### 📓 About this Repository
+
+* This repository hosts coursework and personal experiments.
+* Expect gradual refinement as my skills progress.
